@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Santhosh K - Portfolio</title>
+  <meta name="description" content="Santhosh K - MES Support Engineer and Manufacturing IT portfolio." />
+  <meta name="author" content="Santhosh K" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='82'%3ESK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav-glass">
+    <div class="container nav-inner">
+      <a href="#home" class="nav-brand">Santhosh</a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="hamburger" onclick="document.getElementById('mMenu').classList.toggle('open')" aria-label="Menu">&#9776;</button>
+    </div>
+    <div id="mMenu" class="mobile-menu container">
+      <a href="#about" onclick="closeMenu()">About</a>
+      <a href="#projects" onclick="closeMenu()">Projects</a>
+      <a href="#skills" onclick="closeMenu()">Skills</a>
+      <a href="#experience" onclick="closeMenu()">Experience</a>
+      <a href="#education" onclick="closeMenu()">Education</a>
+      <a href="#contact" onclick="closeMenu()">Contact</a>
+    </div>
+  </header>
+
+  <section id="home">
+    <div class="hw-watermark">MES OPS</div>
+    <div class="hw-ticker" aria-hidden="true">
+      <div class="hw-ticker-track">
+        <span class="hw-ticker-item">MES SUPPORT</span><span class="hw-ticker-dot"></span>
+        <span class="hw-ticker-item">SQL TROUBLESHOOTING</span><span class="hw-ticker-dot"></span>
+        <span class="hw-ticker-item">TRACEABILITY SYSTEMS</span><span class="hw-ticker-dot"></span>
+        <span class="hw-ticker-item">PRODUCTION MONITORING</span><span class="hw-ticker-dot"></span>
+        <span class="hw-ticker-item">INCIDENT MANAGEMENT</span><span class="hw-ticker-dot"></span>
+        <span class="hw-ticker-item">SHOP-FLOOR SUPPORT</span><span class="hw-ticker-dot"></span>
+        <span class="hw-ticker-item">ACTIVE DIRECTORY</span><span class="hw-ticker-dot"></span>
+        <span class="hw-ticker-item">INDUSTRY 4.0</span><span class="hw-ticker-dot"></span>
+        <span class="hw-ticker-item">OPC UA / MODBUS</span><span class="hw-ticker-dot"></span>
+        <span class="hw-ticker-item">WINDOWS SUPPORT</span><span class="hw-ticker-dot"></span>
+        <span class="hw-ticker-item">MYSQL / SQL SERVER</span><span class="hw-ticker-dot"></span>
+        <span class="hw-ticker-item">RELIABILITY WORKFLOWS</span><span class="hw-ticker-dot"></span>
+      </div>
+    </div>
+
+    <div class="hw-body">
+      <div class="fade d1">
+        <p class="hw-eyebrow">Hi, my name is</p>
+        <div class="hw-name-top">SANTHOSH</div>
+        <div class="hw-name-bot">K</div>
+      </div>
+      <div class="hw-portrait-wrap fade d2">
+        <div class="hw-portrait-frame">
+          <img src="IMG_1676.png" alt="Santhosh K" />
+        </div>
+      </div>
+      <div class="hw-right fade d3">
+        <div class="hw-role-1"><span class="rw">MES </span><span class="ra">ENGINEER</span></div>
+        <div class="hw-role-2">&amp; PRODUCTION SUPPORT</div>
+        <div class="hw-role-3">SQL &bull; TRACEABILITY &bull; INDUSTRY 4.0</div>
+      </div>
+    </div>
+
+    <div class="hw-bottom fade d4">
+      <div>
+        <p class="hw-status-label">Current Status</p>
+        <div class="hw-status-badge">
+          <span class="dot"></span>
+          Available for <span class="proj-word">MES Roles</span>
+        </div>
+      </div>
+      <div class="hw-cta">
+        <div>
+          <p class="hw-cta-label">Get in touch</p>
+          <p class="hw-cta-title">LET'S TALK</p>
+        </div>
+        <a href="mailto:santhosh.k0104@outlook.com" class="hw-cta-btn" aria-label="Send email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="hw-mobile" style="display:none;">
+      <canvas id="particleCanvas"></canvas>
+      <div class="mob-gradient-bar"></div>
+
+      <div class="mob-right-ticker" aria-hidden="true">
+        <div class="hw-ticker-track">
+          <span class="hw-ticker-item">MES SUPPORT</span><span class="hw-ticker-dot"></span>
+          <span class="hw-ticker-item">SQL TROUBLESHOOTING</span><span class="hw-ticker-dot"></span>
+          <span class="hw-ticker-item">TRACEABILITY SYSTEMS</span><span class="hw-ticker-dot"></span>
+          <span class="hw-ticker-item">PRODUCTION MONITORING</span><span class="hw-ticker-dot"></span>
+          <span class="hw-ticker-item">INCIDENT MANAGEMENT</span><span class="hw-ticker-dot"></span>
+          <span class="hw-ticker-item">INDUSTRY 4.0</span><span class="hw-ticker-dot"></span>
+        </div>
+      </div>
+
+      <div class="mob-hero-content">
+        <img class="mob-avatar" src="IMG_1676.png" alt="Santhosh K" />
+        <p class="mob-eyebrow">Hi, my name is</p>
+        <h1 class="mob-name">SANTHOSH<span>K</span></h1>
+
+        <div class="mob-roles">
+          <div class="mob-role-main"><span style="color:#e6edf3">MES </span><span class="ra">ENGINEER</span></div>
+          <div class="mob-role-sub">&amp; Production Support</div>
+          <div class="mob-role-sub2">SQL &middot; Traceability &middot; Industry 4.0</div>
+        </div>
+
+        <div class="mob-cards-outer">
+          <div class="mob-cards-track" id="mobCardsTrack">
+            <div class="mob-info-card dc-blue">
+              <div class="mob-card-icon ci-blue"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+              <div class="mob-card-text"><div class="mob-card-label cl-blue">Currently Building</div><div class="mob-card-value">MES Tools</div></div>
+            </div>
+            <div class="mob-info-card dc-green">
+              <div class="mob-card-icon ci-green"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+              <div class="mob-card-text"><div class="mob-card-label cl-green">Open To Work</div><div class="mob-card-value">MES Support</div></div>
+            </div>
+            <div class="mob-info-card dc-amber">
+              <div class="mob-card-icon ci-amber"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <div class="mob-card-text"><div class="mob-card-label cl-amber">Based In</div><div class="mob-card-value">Hosur / Chennai</div></div>
+            </div>
+            <div class="mob-info-card dc-purp">
+              <div class="mob-card-icon ci-purp"><svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div>
+              <div class="mob-card-text"><div class="mob-card-label cl-purp">Education</div><div class="mob-card-value">BCA - SRCAS</div></div>
+            </div>
+            <div class="mob-info-card dc-rose">
+              <div class="mob-card-icon ci-rose"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
+              <div class="mob-card-text"><div class="mob-card-label cl-rose">Focus</div><div class="mob-card-value">SQL / Traceability</div></div>
+            </div>
+            <div class="mob-info-card dc-cyan">
+              <div class="mob-card-icon ci-cyan"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+              <div class="mob-card-text"><div class="mob-card-label cl-cyan">Stack</div><div class="mob-card-value">Node / Python</div></div>
+            </div>
+            <div class="mob-info-card dc-blue">
+              <div class="mob-card-icon ci-blue"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+              <div class="mob-card-text"><div class="mob-card-label cl-blue">Currently Building</div><div class="mob-card-value">MES Tools</div></div>
+            </div>
+            <div class="mob-info-card dc-green">
+              <div class="mob-card-icon ci-green"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+              <div class="mob-card-text"><div class="mob-card-label cl-green">Open To Work</div><div class="mob-card-value">MES Support</div></div>
+            </div>
+            <div class="mob-info-card dc-amber">
+              <div class="mob-card-icon ci-amber"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <div class="mob-card-text"><div class="mob-card-label cl-amber">Based In</div><div class="mob-card-value">Hosur / Chennai</div></div>
+            </div>
+            <div class="mob-info-card dc-cyan">
+              <div class="mob-card-icon ci-cyan"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+              <div class="mob-card-text"><div class="mob-card-label cl-cyan">Stack</div><div class="mob-card-value">Node / Python</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mob-divider"></div>
+      </div>
+
+      <div class="mob-cta-bar">
+        <div class="mob-status-col">
+          <span class="mob-status-eyebrow">Current Status</span>
+          <div class="mob-status-badge">
+            <span class="mob-s-dot"></span>
+            <span class="mob-s-text">Available for <strong>MES Roles</strong></span>
+          </div>
+        </div>
+        <div class="mob-cta-group">
+          <div class="mob-cta-labels">
+            <div class="mob-cta-eyebrow">Get in touch</div>
+            <div class="mob-cta-title">LET'S TALK</div>
+          </div>
+          <button class="mob-cta-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})" aria-label="Contact">
+            <svg viewBox="0 0 24 24"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title fade">About</h2>
+      <p class="section-sub fade d1">A short intro about myself</p>
+      <div class="grid-about fade d2">
+        <div class="glass-card card">
+          <h3>Bio</h3>
+          <p>I am an MES Support Engineer with production support experience at Tata Electronics Private Limited, working on systems that support manufacturing execution, traceability, data validation, and shop-floor continuity.</p>
+          <p>My work focuses on SQL troubleshooting, incident response, Windows and Active Directory support, production application monitoring, and practical Industry 4.0 workflows. I also build self-projects around MES platforms, reliability dashboards, and manufacturing IT tooling.</p>
+        </div>
+        <div class="glass-card card">
+          <h3>Quick Facts</h3>
+          <ul>
+            <li>Location: Hosur / Chennai, TN</li>
+            <li>Role: MES Support Engineer</li>
+            <li>Education: BCA at SRCAS</li>
+            <li>Email: santhosh.k0104@outlook.com</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title fade">Projects</h2>
+      <p class="section-sub fade d1">Some systems and tools I've built recently.</p>
+
+      <div class="projects-mobile scrollbar-hide fade d2" style="display:none;gap:.75rem;overflow-x:auto;padding-bottom:1rem;">
+        <div class="glass-card card" style="min-width:280px;max-width:300px;flex-shrink:0;">
+          <div class="emoji">01</div><h3>Operon OPS 1.0</h3>
+          <p>A Manufacturing Execution System concept with work orders, routing, WIP tracking, KPI dashboards, and production-grade API structure.</p>
+          <div class="tags"><span class="tech-badge" style="font-size:.75rem">Node</span><span class="tech-badge" style="font-size:.75rem">Express</span><span class="tech-badge" style="font-size:.75rem">MySQL</span></div>
+          <a class="btn-ghost" href="https://github.com/Sandy32513/tantier-mes" target="_blank" style="font-size:.85rem;margin-top:.5rem">Source &rarr;</a>
+        </div>
+        <div class="glass-card card" style="min-width:280px;max-width:300px;flex-shrink:0;">
+          <div class="emoji">02</div><h3>Personal Usage Tracker V3</h3>
+          <p>Event-driven Windows telemetry pipeline with queue processing, fault tolerance, Windows service deployment, and reliability patterns.</p>
+          <div class="tags"><span class="tech-badge" style="font-size:.75rem">Python</span><span class="tech-badge" style="font-size:.75rem">SQL Server</span><span class="tech-badge" style="font-size:.75rem">SQLite</span></div>
+          <a class="btn-ghost" href="https://github.com/Sandy32513/personal-usage-tracker" target="_blank" style="font-size:.85rem;margin-top:.5rem">Source &rarr;</a>
+        </div>
+        <div class="glass-card card" style="min-width:280px;max-width:300px;flex-shrink:0;">
+          <div class="emoji">03</div><h3>Traceability Incident Console</h3>
+          <p>Support dashboard concept for SFC, TRACE, and DSS style incidents with status visibility, escalation notes, and root-cause grouping.</p>
+          <div class="tags"><span class="tech-badge" style="font-size:.75rem">SQL</span><span class="tech-badge" style="font-size:.75rem">Dashboards</span><span class="tech-badge" style="font-size:.75rem">MES</span></div>
+          <a class="btn-ghost" href="https://github.com/Sandy32513" target="_blank" style="font-size:.85rem;margin-top:.5rem">Source &rarr;</a>
+        </div>
+        <div class="glass-card card" style="min-width:280px;max-width:300px;flex-shrink:0;">
+          <div class="emoji">04</div><h3>SQL Downtime Analytics</h3>
+          <p>Manufacturing support analytics concept for downtime, ticket categories, repeated SQL failures, and shift-level production insights.</p>
+          <div class="tags"><span class="tech-badge" style="font-size:.75rem">SQL</span><span class="tech-badge" style="font-size:.75rem">Reports</span><span class="tech-badge" style="font-size:.75rem">Ops</span></div>
+          <a class="btn-ghost" href="https://github.com/Sandy32513" target="_blank" style="font-size:.85rem;margin-top:.5rem">Source &rarr;</a>
+        </div>
+        <div class="glass-card card" style="min-width:280px;max-width:300px;flex-shrink:0;">
+          <div class="emoji">05</div><h3>MES Monitoring Dashboard</h3>
+          <p>Production application monitoring prototype for service status, incident trend review, and shop-floor support visibility.</p>
+          <div class="tags"><span class="tech-badge" style="font-size:.75rem">JavaScript</span><span class="tech-badge" style="font-size:.75rem">APIs</span><span class="tech-badge" style="font-size:.75rem">Monitoring</span></div>
+          <a class="btn-ghost" href="https://github.com/Sandy32513" target="_blank" style="font-size:.85rem;margin-top:.5rem">Source &rarr;</a>
+        </div>
+      </div>
+
+      <div class="grid-3 projects-desktop fade d2">
+        <div class="glass-card card">
+          <div class="emoji">01</div><h3>Operon OPS 1.0</h3>
+          <p>A Manufacturing Execution System concept with work orders, routing, WIP tracking, KPI dashboards, and production-grade API structure.</p>
+          <div class="tags"><span class="tech-badge">Node</span><span class="tech-badge">Express</span><span class="tech-badge">MySQL</span><span class="tech-badge">MES</span></div>
+          <a class="btn-ghost" href="https://github.com/Sandy32513/tantier-mes" target="_blank" style="margin-top:.75rem">Source &rarr;</a>
+        </div>
+        <div class="glass-card card">
+          <div class="emoji">02</div><h3>Personal Usage Tracker V3</h3>
+          <p>Event-driven Windows telemetry pipeline with queue processing, fault tolerance, Windows service deployment, and reliability patterns.</p>
+          <div class="tags"><span class="tech-badge">Python</span><span class="tech-badge">SQL Server</span><span class="tech-badge">SQLite</span></div>
+          <a class="btn-ghost" href="https://github.com/Sandy32513/personal-usage-tracker" target="_blank" style="margin-top:.75rem">Source &rarr;</a>
+        </div>
+        <div class="glass-card card">
+          <div class="emoji">03</div><h3>Traceability Incident Console</h3>
+          <p>Support dashboard concept for SFC, TRACE, and DSS style incidents with status visibility, escalation notes, and root-cause grouping.</p>
+          <div class="tags"><span class="tech-badge">SQL</span><span class="tech-badge">Dashboards</span><span class="tech-badge">MES</span></div>
+          <a class="btn-ghost" href="https://github.com/Sandy32513" target="_blank" style="margin-top:.75rem">Source &rarr;</a>
+        </div>
+        <div class="glass-card card">
+          <div class="emoji">04</div><h3>SQL Downtime Analytics</h3>
+          <p>Manufacturing support analytics concept for downtime, ticket categories, repeated SQL failures, and shift-level production insights.</p>
+          <div class="tags"><span class="tech-badge">SQL</span><span class="tech-badge">Reports</span><span class="tech-badge">Ops</span></div>
+          <a class="btn-ghost" href="https://github.com/Sandy32513" target="_blank" style="margin-top:.75rem">Source &rarr;</a>
+        </div>
+        <div class="glass-card card">
+          <div class="emoji">05</div><h3>MES Monitoring Dashboard</h3>
+          <p>Production application monitoring prototype for service status, incident trend review, and shop-floor support visibility.</p>
+          <div class="tags"><span class="tech-badge">JavaScript</span><span class="tech-badge">APIs</span><span class="tech-badge">Monitoring</span></div>
+          <a class="btn-ghost" href="https://github.com/Sandy32513" target="_blank" style="margin-top:.75rem">Source &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title fade">Skills</h2>
+      <p class="section-sub fade d1">Engineering tools, platforms, and production support capabilities.</p>
+
+      <svg class="skills-icon-defs" aria-hidden="true">
+        <defs>
+          <symbol id="skill-html5" viewBox="0 0 24 24">
+            <path d="M1.5 0h21l-1.91 21.56L11.98 24 3.41 21.56 1.5 0zm17.09 4.41H5.41l.21 2.62h10.13l-.26 2.72H5.86l.23 2.57h9.18l-.35 3.55-2.95.8-3-.81-.19-2.15H6.14l.33 4.17 5.51 1.5 5.48-1.49.76-8.14.37-5.34z"/>
+          </symbol>
+          <symbol id="skill-api" viewBox="0 0 24 24">
+            <path d="M8 7H5a3 3 0 0 0-3 3v4a3 3 0 0 0 3 3h3M16 7h3a3 3 0 0 1 3 3v4a3 3 0 0 1-3 3h-3M8 12h8M12 8v8"/>
+          </symbol>
+          <symbol id="skill-node" viewBox="0 0 24 24">
+            <path d="M12 1.5 21.1 6.75v10.5L12 22.5l-9.1-5.25V6.75L12 1.5zm-3.9 6v9h2.15v-5.76l4.02 5.76h1.65v-9h-2.17v5.7l-3.98-5.7H8.1z"/>
+          </symbol>
+          <symbol id="skill-python" viewBox="0 0 24 24">
+            <path d="M11.93 1.5c-4.72 0-4.42 2.05-4.42 2.05v2.13h4.5v.64H5.72S2.7 5.98 2.7 10.7c0 4.73 2.64 4.56 2.64 4.56h1.58v-2.21s-.09-2.64 2.6-2.64h4.47s2.51.04 2.51-2.43V3.92S16.88 1.5 11.93 1.5zM9.45 3.43a.81.81 0 1 1 0 1.62.81.81 0 0 1 0-1.62zm2.62 19.07c4.72 0 4.42-2.05 4.42-2.05v-2.13h-4.5v-.64h6.29s3.02.34 3.02-4.38c0-4.73-2.64-4.56-2.64-4.56h-1.58v2.21s.09 2.64-2.6 2.64h-4.47S7.5 13.55 7.5 16.02v4.06s-.38 2.42 4.57 2.42zm2.48-1.93a.81.81 0 1 1 0-1.62.81.81 0 0 1 0 1.62z"/>
+          </symbol>
+          <symbol id="skill-java" viewBox="0 0 24 24">
+            <path d="M8.3 17.7s-.85.5.6.67c1.76.2 2.66.17 4.6-.2 0 0 .51.32 1.22.6-4.33 1.86-9.8-.1-6.42-1.07zm-.53-2.4s-.95.7.5.85c1.88.2 3.36.22 5.92-.28 0 0 .36.36.92.55-5.25 1.54-11.1.12-7.34-1.12zm4.47-4.08c1.07 1.23-.28 2.33-.28 2.33s2.72-1.4 1.47-3.16c-1.17-1.64-2.07-2.46 2.78-5.27 0 0-7.62 1.9-3.97 6.1zm5.75 8.27s.63.52-.7.92c-2.52.76-10.5.99-12.72.03-.8-.35.7-.83 1.17-.93.49-.1.77-.08.77-.08-.89-.62-5.74 1.23-2.46 1.76 8.95 1.45 16.31-.65 13.94-1.71zM8.7 12.8s-4.07.97-1.44 1.32c1.1.15 3.3.12 5.35-.06 1.67-.14 3.34-.45 3.34-.45s-.59.25-1.02.55c-4.13 1.09-12.1.58-9.8-.53 1.94-.94 3.57-.83 3.57-.83zm7.23 4s3.33-1.73 3.58-3.79c0 0-.1 1.58-2.96 2.8-3.24 1.39-.73 2.18 0 3.09 0 0-1.17-.98-.62-2.1zM9.11 23.17c3.97.25 10.07-.14 10.21-2.02 0 0-.28.71-3.28 1.28-3.38.64-7.55.57-10.02.16 0 0 .5.42 3.09.58z"/>
+          </symbol>
+          <symbol id="skill-database" viewBox="0 0 24 24">
+            <ellipse cx="12" cy="5" rx="8" ry="3"/>
+            <path d="M4 5v7c0 1.66 3.58 3 8 3s8-1.34 8-3V5M4 12v7c0 1.66 3.58 3 8 3s8-1.34 8-3v-7"/>
+          </symbol>
+          <symbol id="skill-git" viewBox="0 0 24 24">
+            <path d="m23.55 10.93-10.48-10.48a1.54 1.54 0 0 0-2.18 0L8.71 2.63l2.76 2.76a1.83 1.83 0 0 1 2.31 2.33l2.66 2.66a1.83 1.83 0 1 1-1.1 1.03l-2.48-2.48v6.52a1.83 1.83 0 1 1-1.5-.05V8.82a1.84 1.84 0 0 1-1-2.41L7.64 3.69.45 10.89a1.54 1.54 0 0 0 0 2.18l10.48 10.48a1.54 1.54 0 0 0 2.18 0l10.44-10.44a1.54 1.54 0 0 0 0-2.18z"/>
+          </symbol>
+          <symbol id="skill-github" viewBox="0 0 24 24">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.88-1.37-3.88-1.37-.52-1.34-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18A11.1 11.1 0 0 1 12 6.16c.98 0 1.96.13 2.88.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.42.36.78 1.06.78 2.14v3.04c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+          </symbol>
+          <symbol id="skill-windows" viewBox="0 0 24 24">
+            <path d="M1 4.2 10.1 3v8.35H1V4.2zm10.1 8.35V21L1 19.6v-7.05h10.1zm1.25-9.73L23 1.35v10H12.35V2.82zm0 9.73H23v10.1l-10.65-1.48v-8.62z"/>
+          </symbol>
+          <symbol id="skill-apple" viewBox="0 0 24 24">
+            <path d="M18.71 12.69c.03-2.36 1.93-3.5 2.02-3.55-1.1-1.61-2.82-1.83-3.43-1.86-1.44-.15-2.84.86-3.57.86-.75 0-1.87-.85-3.09-.82-1.57.02-3.05.93-3.85 2.34-1.66 2.88-.42 7.11 1.17 9.44.8 1.14 1.73 2.42 2.95 2.37 1.19-.05 1.64-.76 3.08-.76 1.43 0 1.84.76 3.08.73 1.28-.02 2.08-1.15 2.85-2.3.92-1.31 1.29-2.61 1.3-2.68-.03-.01-2.48-.96-2.51-3.77zM16.36 5.75c.64-.8 1.08-1.88.96-2.96-.93.04-2.1.64-2.76 1.42-.59.7-1.11 1.82-.98 2.86 1.05.08 2.11-.53 2.78-1.32z"/>
+          </symbol>
+          <symbol id="skill-android" viewBox="0 0 24 24">
+            <path d="M7.18 5.42 5.63 2.73a.44.44 0 0 1 .16-.6.44.44 0 0 1 .6.16l1.57 2.72A9.6 9.6 0 0 1 12 4.13c1.46 0 2.83.32 4.04.88l1.57-2.72a.44.44 0 0 1 .6-.16.44.44 0 0 1 .16.6l-1.55 2.69A7.98 7.98 0 0 1 20 11.75H4a7.98 7.98 0 0 1 3.18-6.33zM8 9.13a.88.88 0 1 0 0-1.76.88.88 0 0 0 0 1.76zm8 0a.88.88 0 1 0 0-1.76.88.88 0 0 0 0 1.76zM4 12.63h16v7.74a1.5 1.5 0 0 1-1.5 1.5h-1v1.25a.88.88 0 1 1-1.75 0v-1.25h-7.5v1.25a.88.88 0 1 1-1.75 0v-1.25h-1A1.5 1.5 0 0 1 4 20.37v-7.74z"/>
+          </symbol>
+          <symbol id="skill-linux" viewBox="0 0 24 24">
+            <path d="M12 2.1c-2.18 0-3.06 2.1-3.06 4.56 0 1.34-.35 2.36-.91 3.25-.73 1.15-1.58 2.24-1.86 3.78-.21 1.2.06 2.33.73 3.05-.47.51-.77 1.13-.77 1.82 0 1.56 1.54 2.84 3.43 2.84.95 0 1.82-.32 2.44-.84.62.52 1.49.84 2.44.84 1.89 0 3.43-1.28 3.43-2.84 0-.69-.3-1.31-.77-1.82.67-.72.94-1.85.73-3.05-.28-1.54-1.13-2.63-1.86-3.78-.56-.89-.91-1.91-.91-3.25C15.06 4.2 14.18 2.1 12 2.1zm-1.22 4.34a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6zm2.44 0a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6zM12 8.36l1.45 1.13L12 10.4l-1.45-.91L12 8.36zm-2.44 8.03c.69 0 1.32.22 1.8.59-.43 1.51-1.45 2.55-2.62 2.55-.72 0-1.38-.39-1.88-1.03.04-1.17 1.23-2.11 2.7-2.11zm4.88 0c1.47 0 2.66.94 2.7 2.11-.5.64-1.16 1.03-1.88 1.03-1.17 0-2.19-1.04-2.62-2.55.48-.37 1.11-.59 1.8-.59z"/>
+          </symbol>
+          <symbol id="skill-mes" viewBox="0 0 24 24">
+            <path d="M3 21V9l6 3V8l6 4V5h6v16H3zM7 17h2M12 17h2M17 17h2M18 5V2"/>
+          </symbol>
+          <symbol id="skill-incident" viewBox="0 0 24 24">
+            <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4M12 7v4M12 14h.01"/>
+          </symbol>
+          <symbol id="skill-support" viewBox="0 0 24 24">
+            <path d="M4 13a8 8 0 0 1 16 0M4 13v4a2 2 0 0 0 2 2h2v-6H4zM20 13v4a2 2 0 0 1-2 2h-2v-6h4zM16 19c0 2-1.5 3-4 3"/>
+          </symbol>
+          <symbol id="skill-application" viewBox="0 0 24 24">
+            <rect x="3" y="4" width="18" height="13" rx="2"/>
+            <path d="M8 21h8M12 17v4M7 8h3M7 12h6"/>
+          </symbol>
+          <symbol id="skill-trace" viewBox="0 0 24 24">
+            <circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="18" r="2"/>
+            <path d="M7 6h10M6.5 7.5l4.2 8.7M17.5 7.5l-4.2 8.7"/>
+          </symbol>
+          <symbol id="skill-root" viewBox="0 0 24 24">
+            <circle cx="10" cy="10" r="6"/><path d="m14.5 14.5 6 6M10 7v3l2 2"/>
+          </symbol>
+          <symbol id="skill-sla" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2M8 2l-2 3M16 2l2 3"/>
+          </symbol>
+          <symbol id="skill-tools" viewBox="0 0 24 24">
+            <path d="M14.7 6.3a4 4 0 0 0-5 5L3 18v3h3l6.7-6.7a4 4 0 0 0 5-5l-2.4 2.4-3-3 2.4-2.4z"/>
+          </symbol>
+          <symbol id="skill-monitor" viewBox="0 0 24 24">
+            <path d="M3 12h4l2-5 4 10 2-5h6M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/>
+          </symbol>
+        </defs>
+      </svg>
+
+      <div class="skills-categories">
+        <section class="skill-group fade d2" aria-labelledby="skills-frontend">
+          <div class="skill-group-heading">
+            <h3 id="skills-frontend">Frontend &amp; Integration</h3>
+            <span>02 skills</span>
+          </div>
+          <div class="skill-grid">
+            <article class="skill-card" style="--skill-color:#E34F26;--skill-glow:rgba(227,79,38,.36)">
+              <svg class="skill-logo brand-logo" aria-hidden="true"><use href="#skill-html5"/></svg>
+              <h4>HTML5</h4>
+            </article>
+            <article class="skill-card" style="--skill-color:#22d3ee;--skill-glow:rgba(34,211,238,.34)">
+              <svg class="skill-logo stroke-logo" aria-hidden="true"><use href="#skill-api"/></svg>
+              <h4>REST APIs</h4>
+            </article>
+          </div>
+        </section>
+
+        <section class="skill-group fade d2" aria-labelledby="skills-backend">
+          <div class="skill-group-heading">
+            <h3 id="skills-backend">Backend &amp; Programming</h3>
+            <span>03 skills</span>
+          </div>
+          <div class="skill-grid">
+            <article class="skill-card" style="--skill-color:#68A063;--skill-glow:rgba(104,160,99,.36)">
+              <svg class="skill-logo brand-logo" aria-hidden="true"><use href="#skill-node"/></svg>
+              <h4>Node.js</h4>
+            </article>
+            <article class="skill-card" style="--skill-color:#FFD43B;--skill-glow:rgba(255,212,59,.32)">
+              <svg class="skill-logo brand-logo" aria-hidden="true"><use href="#skill-python"/></svg>
+              <h4>Python</h4>
+            </article>
+            <article class="skill-card" style="--skill-color:#F89820;--skill-glow:rgba(248,152,32,.34)">
+              <svg class="skill-logo brand-logo" aria-hidden="true"><use href="#skill-java"/></svg>
+              <h4>Java</h4>
+            </article>
+          </div>
+        </section>
+
+        <section class="skill-group fade d2" aria-labelledby="skills-database">
+          <div class="skill-group-heading">
+            <h3 id="skills-database">Database</h3>
+            <span>01 skill</span>
+          </div>
+          <div class="skill-grid">
+            <article class="skill-card" style="--skill-color:#5DADE2;--skill-glow:rgba(93,173,226,.34)">
+              <svg class="skill-logo stroke-logo" aria-hidden="true"><use href="#skill-database"/></svg>
+              <h4>SQL Server / MySQL</h4>
+            </article>
+          </div>
+        </section>
+
+        <section class="skill-group fade d2" aria-labelledby="skills-version-control">
+          <div class="skill-group-heading">
+            <h3 id="skills-version-control">Version Control</h3>
+            <span>02 skills</span>
+          </div>
+          <div class="skill-grid">
+            <article class="skill-card" style="--skill-color:#F05032;--skill-glow:rgba(240,80,50,.34)">
+              <svg class="skill-logo brand-logo" aria-hidden="true"><use href="#skill-git"/></svg>
+              <h4>Git</h4>
+            </article>
+            <article class="skill-card" style="--skill-color:#F0F6FC;--skill-glow:rgba(240,246,252,.25)">
+              <svg class="skill-logo brand-logo" aria-hidden="true"><use href="#skill-github"/></svg>
+              <h4>GitHub</h4>
+            </article>
+          </div>
+        </section>
+
+        <section class="skill-group fade d2" aria-labelledby="skills-platforms">
+          <div class="skill-group-heading">
+            <h3 id="skills-platforms">Operating Systems &amp; Support</h3>
+            <span>05 skills</span>
+          </div>
+          <div class="skill-grid">
+            <article class="skill-card" style="--skill-color:#00A4EF;--skill-glow:rgba(0,164,239,.36)">
+              <svg class="skill-logo brand-logo" aria-hidden="true"><use href="#skill-windows"/></svg>
+              <h4>Windows Support</h4>
+            </article>
+            <article class="skill-card" style="--skill-color:#E6EDF3;--skill-glow:rgba(230,237,243,.24)">
+              <svg class="skill-logo brand-logo" aria-hidden="true"><use href="#skill-apple"/></svg>
+              <h4>macOS</h4>
+            </article>
+            <article class="skill-card" style="--skill-color:#B9C2CC;--skill-glow:rgba(185,194,204,.24)">
+              <svg class="skill-logo brand-logo" aria-hidden="true"><use href="#skill-apple"/></svg>
+              <h4>iOS</h4>
+            </article>
+            <article class="skill-card" style="--skill-color:#3DDC84;--skill-glow:rgba(61,220,132,.34)">
+              <svg class="skill-logo brand-logo" aria-hidden="true"><use href="#skill-android"/></svg>
+              <h4>Android</h4>
+            </article>
+            <article class="skill-card" style="--skill-color:#FCC624;--skill-glow:rgba(252,198,36,.3)">
+              <svg class="skill-logo brand-logo" aria-hidden="true"><use href="#skill-linux"/></svg>
+              <h4>Linux</h4>
+            </article>
+          </div>
+        </section>
+
+        <section class="skill-group fade d2" aria-labelledby="skills-mes">
+          <div class="skill-group-heading">
+            <h3 id="skills-mes">MES &amp; Operations</h3>
+            <span>09 capabilities</span>
+          </div>
+          <div class="skill-grid">
+            <article class="skill-card" style="--skill-color:#64B5F6;--skill-glow:rgba(100,181,246,.36)">
+              <svg class="skill-logo stroke-logo" aria-hidden="true"><use href="#skill-mes"/></svg>
+              <h4>Manufacturing Execution Systems</h4>
+            </article>
+            <article class="skill-card" style="--skill-color:#FB7185;--skill-glow:rgba(251,113,133,.32)">
+              <svg class="skill-logo stroke-logo" aria-hidden="true"><use href="#skill-incident"/></svg>
+              <h4>Incident Management</h4>
+            </article>
+            <article class="skill-card" style="--skill-color:#38D39F;--skill-glow:rgba(56,211,159,.32)">
+              <svg class="skill-logo stroke-logo" aria-hidden="true"><use href="#skill-support"/></svg>
+              <h4>Production Support</h4>
+            </article>
+            <article class="skill-card" style="--skill-color:#8A7DFF;--skill-glow:rgba(138,125,255,.34)">
+              <svg class="skill-logo stroke-logo" aria-hidden="true"><use href="#skill-application"/></svg>
+              <h4>Application Support</h4>
+            </article>
+            <article class="skill-card" style="--skill-color:#22D3EE;--skill-glow:rgba(34,211,238,.32)">
+              <svg class="skill-logo stroke-logo" aria-hidden="true"><use href="#skill-trace"/></svg>
+              <h4>Traceability Systems</h4>
+            </article>
+            <article class="skill-card" style="--skill-color:#F5A524;--skill-glow:rgba(245,165,36,.32)">
+              <svg class="skill-logo stroke-logo" aria-hidden="true"><use href="#skill-root"/></svg>
+              <h4>Root Cause Analysis</h4>
+            </article>
+            <article class="skill-card" style="--skill-color:#A78BFA;--skill-glow:rgba(167,139,250,.32)">
+              <svg class="skill-logo stroke-logo" aria-hidden="true"><use href="#skill-sla"/></svg>
+              <h4>SLA Management</h4>
+            </article>
+            <article class="skill-card" style="--skill-color:#FB923C;--skill-glow:rgba(251,146,60,.32)">
+              <svg class="skill-logo stroke-logo" aria-hidden="true"><use href="#skill-tools"/></svg>
+              <h4>Troubleshooting</h4>
+            </article>
+            <article class="skill-card" style="--skill-color:#4ADE80;--skill-glow:rgba(74,222,128,.32)">
+              <svg class="skill-logo stroke-logo" aria-hidden="true"><use href="#skill-monitor"/></svg>
+              <h4>Monitoring &amp; Alerting</h4>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="container">
+      <h2 class="section-title fade">Experience</h2>
+      <p class="section-sub fade d1">Production support work and manufacturing IT focus areas.</p>
+      <div class="grid-3 fade d2">
+        <div class="glass-card card">
+          <div class="emoji">01</div>
+          <h3>MES Support Engineer</h3>
+          <p>Real-time production application support for manufacturing execution workflows, traceability issues, and shop-floor continuity.</p>
+          <div class="tags"><span class="tech-badge">Tata Electronics</span><span class="tech-badge">Apr 2025 - Present</span></div>
+        </div>
+        <div class="glass-card card">
+          <div class="emoji">02</div>
+          <h3>SQL &amp; Traceability Support</h3>
+          <p>Validation, investigation, and troubleshooting for manufacturing records, SFC-style flows, TRACE data, and data integrity cases.</p>
+          <div class="tags"><span class="tech-badge">SQL</span><span class="tech-badge">TRACE</span><span class="tech-badge">DSS</span></div>
+        </div>
+        <div class="glass-card card">
+          <div class="emoji">03</div>
+          <h3>Incident Coordination</h3>
+          <p>SLA-bound issue handling, escalation coordination, shift handover notes, and cross-functional support with operations teams.</p>
+          <div class="tags"><span class="tech-badge">L1 Support</span><span class="tech-badge">Monitoring</span><span class="tech-badge">AD</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="container">
+      <h2 class="section-title fade">Education</h2>
+      <p class="section-sub fade d1">My academic background and qualifications.</p>
+      <div class="timeline fade d2">
+        <div class="timeline-item">
+          <h3>Bachelor of Computer Applications (BCA) - SRCAS</h3>
+          <div class="meta">2020 - 2024 - Coimbatore</div>
+          <p>Computer applications, programming, database management, web development, and systems fundamentals.</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Manufacturing IT Upskilling</h3>
+          <div class="meta">MES - SQL - Industry 4.0</div>
+          <p>Focused learning around MES concepts, production support, traceability, OPC UA, Modbus, IIoT concepts, and reliability workflows.</p>
+        </div>
+        <div class="timeline-item">
+          <h3>Higher Secondary - Computer Science</h3>
+          <div class="meta">Tamil Nadu</div>
+          <p>Foundational computer science, programming logic, and database concepts before moving into application development.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title fade">Contact</h2>
+      <p class="section-sub fade d1">Have an opportunity or MES support role? Let's talk.</p>
+      <svg class="liquid-glass-filter" aria-hidden="true">
+        <defs>
+          <filter id="liquid-glass-distortion" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+            <feTurbulence type="fractalNoise" baseFrequency=".015 .045" numOctaves="1" seed="17" result="noise"/>
+            <feGaussianBlur in="noise" stdDeviation="1.7" result="softNoise"/>
+            <feDisplacementMap in="SourceGraphic" in2="softNoise" scale="28" xChannelSelector="R" yChannelSelector="B"/>
+          </filter>
+        </defs>
+      </svg>
+      <div class="contact-grid fade d2">
+        <div class="glass-card card">
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <input class="form-input" name="name" placeholder="Your name" required />
+              <input class="form-input" name="email" type="email" placeholder="Email" required />
+            </div>
+            <input class="form-input" name="subject" placeholder="Subject" />
+            <textarea class="form-input" name="message" placeholder="Message" required></textarea>
+            <div class="contact-actions">
+              <button class="btn-primary" type="submit">Send Message</button>
+              <a
+                id="resumeDownload"
+                class="resume-download liquid-glass-button"
+                href="public/Santhosh_K_Resume.pdf"
+                download="Santhosh_K_Resume.pdf"
+                aria-describedby="resumeDownloadStatus"
+              >
+                <span class="liquid-glass-layer liquid-glass-distortion" aria-hidden="true"></span>
+                <span class="liquid-glass-layer liquid-glass-tint" aria-hidden="true"></span>
+                <span class="liquid-glass-layer liquid-glass-shine" aria-hidden="true"></span>
+                <span class="liquid-glass-content">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2"/>
+                  </svg>
+                  <span>Download Resume</span>
+                </span>
+              </a>
+            </div>
+            <p id="resumeDownloadStatus" class="resume-status" role="status" aria-live="polite"></p>
+            <p id="formStatus" style="color:var(--muted);font-size:.9rem;margin-top:.5rem;"></p>
+          </form>
+        </div>
+        <div class="contact-panel">
+          <p class="contact-kicker">Connect</p>
+          <h3>Contact Channels</h3>
+          <p class="contact-copy">Fast links for professional updates, code, direct messages, and portfolio work.</p>
+          <div class="liquid-glass-dock">
+            <span class="liquid-glass-layer liquid-glass-distortion" aria-hidden="true"></span>
+            <span class="liquid-glass-layer liquid-glass-tint" aria-hidden="true"></span>
+            <span class="liquid-glass-layer liquid-glass-shine" aria-hidden="true"></span>
+            <div class="contact-icons" role="group" aria-label="Contact platforms">
+              <a class="contact-icon linkedin" href="https://linkedin.com/in/santhoshkumar2024" target="_blank" rel="noopener" aria-label="LinkedIn" data-tooltip="LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.266 2.37 4.266 5.455v6.286zM5.337 7.433a2.063 2.063 0 1 1 0-4.126 2.063 2.063 0 0 1 0 4.126zM7.119 20.452H3.554V9h3.565v11.452z"/>
+                </svg>
+              </a>
+              <a class="contact-icon github" href="https://github.com/Sandy32513" target="_blank" rel="noopener" aria-label="GitHub" data-tooltip="GitHub">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.02c-3.2.7-3.88-1.37-3.88-1.37-.52-1.34-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18A11.1 11.1 0 0 1 12 6.16c.98 0 1.96.13 2.88.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.42.36.78 1.06.78 2.14v3.04c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                </svg>
+              </a>
+              <a class="contact-icon outlook" href="mailto:santhosh.k0104@outlook.com" aria-label="Outlook" data-tooltip="Outlook">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="outlookGradient" x1="2" y1="4" x2="22" y2="20" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#28A8EA"/>
+                      <stop offset=".55" stop-color="#0078D4"/>
+                      <stop offset="1" stop-color="#064D9A"/>
+                    </linearGradient>
+                  </defs>
+                  <path fill="url(#outlookGradient)" d="M13 4.75h7.1c.77 0 1.4.63 1.4 1.4v11.7c0 .77-.63 1.4-1.4 1.4H13V4.75z"/>
+                  <path fill="#50D9FF" d="M13 6.25h6.85v3.9H13z"/>
+                  <path fill="#0A5DBB" d="M13 13.85 21.5 8.8v8.95c0 .83-.67 1.5-1.5 1.5h-7v-5.4z"/>
+                  <path fill="#fff" opacity=".9" d="m13 11.05 4.35 2.75 4.15-2.65v-1.7l-4.15 2.7L13 9.45v1.6z"/>
+                  <path fill="#0078D4" d="M2.5 6.7 13.5 4.75v14.5L2.5 17.3V6.7z"/>
+                  <path fill="#fff" d="M8.05 9.05c-1.8 0-3.05 1.38-3.05 3.28 0 1.88 1.22 3.2 2.98 3.2 1.79 0 3.04-1.36 3.04-3.27 0-1.88-1.2-3.21-2.97-3.21zm-.03 1.35c.86 0 1.39.74 1.39 1.89 0 1.17-.52 1.9-1.38 1.9-.84 0-1.4-.74-1.4-1.88 0-1.16.54-1.91 1.39-1.91z"/>
+                </svg>
+              </a>
+              <a class="contact-icon instagram" href="https://www.instagram.com/__darkness_healer__/" target="_blank" rel="noopener" aria-label="Instagram" data-tooltip="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="instagramGradient" x1="3" y1="21" x2="21" y2="3" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#FEDA75"/>
+                      <stop offset=".28" stop-color="#FA7E1E"/>
+                      <stop offset=".52" stop-color="#D62976"/>
+                      <stop offset=".76" stop-color="#962FBF"/>
+                      <stop offset="1" stop-color="#4F5BD5"/>
+                    </linearGradient>
+                  </defs>
+                  <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="url(#instagramGradient)" stroke-width="2.3"/>
+                  <circle cx="12" cy="12" r="4.1" fill="none" stroke="url(#instagramGradient)" stroke-width="2.3"/>
+                  <circle cx="17.35" cy="6.65" r="1.25" fill="url(#instagramGradient)"/>
+                </svg>
+              </a>
+              <a class="contact-icon whatsapp" href="https://wa.me/918428069874" target="_blank" rel="noopener" aria-label="WhatsApp" data-tooltip="WhatsApp">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12.04 2.25A9.67 9.67 0 0 0 2.35 11.9c0 1.72.46 3.35 1.34 4.8L2.25 21.75l5.18-1.36a9.7 9.7 0 0 0 4.61 1.17h.01a9.66 9.66 0 0 0-.01-19.31z" fill="#25D366"/>
+                  <path d="M17.61 14.4c-.3-.15-1.77-.87-2.05-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.88.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.14-.27-.21-.57-.36z" fill="#fff"/>
+                </svg>
+              </a>
+              <a class="contact-icon website" href="https://yourwebsite.com" target="_blank" rel="noopener" aria-label="Website" data-tooltip="Website">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z" fill="none" stroke="currentColor" stroke-width="1.9"/>
+                  <path d="M3.65 9h16.7M3.65 15h16.7M12 3c2.1 2.35 3.15 5.35 3.15 9S14.1 18.65 12 21M12 3C9.9 5.35 8.85 8.35 8.85 12S9.9 18.65 12 21" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container inner">
+      <span>&copy; <span id="year"></span> Santhosh K</span>
+      <a class="btn-ghost" href="#home">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
